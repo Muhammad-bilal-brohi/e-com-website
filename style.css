@@ -1,0 +1,242 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+/* Variable Define in Css */
+:root {
+    --bg: #fafbfc;
+    --text: #111827;
+    --ecom-theme: #0d9488;
+    --ecom-dark: #0d5c55;
+    --navbar: #ffffff;
+    --shadow: 0px 1px 15px rgba(0, 0, 0, 0.5);
+    --border: #0ef1df;
+    --textcolor: #15e0cf;
+    --radius: 10px;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.8;
+
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 32px;
+    background: var(--navbar);
+    box-shadow: var(--shadow);
+    border-bottom: 1px solid var(--border);
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.navbar-left .logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--textcolor);
+    letter-spacing: -0.19em;
+}
+
+.navbar-left .logo:hover {
+    color: var(--ecom-dark);
+}
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    flex-wrap: wrap;
+}
+
+.menu-bar {
+    display: flex;
+    list-style: none;
+    gap: 6px;
+}
+
+.menu-bar li {
+    padding: 10px 16px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    color: var(--textcolor);
+
+}
+
+.menu-bar li:hover {
+    color: var(--ecom-dark);
+    background-color: rgba(15, 118, 11, 0.08);
+    border-radius: 13px;
+}
+
+.search-bar {
+    position: relative;
+
+}
+
+.search-bar input {
+    padding: 12px 18px 12px 16px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    width: 240px;
+    font-size: 0.9375rem;
+    background: var(--bg);
+}
+
+.hero {
+    background: linear-gradient(135deg, #28d4c6 0%, #1fc2b4 50%, #078b80 70%, #0c5c55 100%);
+    color: var(--bg);
+    padding: 80px 24px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background: radial-gradient(circle at 20% 80%, rgba(255, 255, 255, 0.06) 0%, transparent 50%),
+        radial-gradient(cirle at 80% 20%, rgba(255, 255, 255, 0.06) 0%, transparent 40%);
+    pointer-events: none;
+
+}
+
+.hero h1 {
+    font-size: 2.7rem;
+    font-weight: 700;
+    margin-bottom: 14px;
+    /* letter-spacing: -0.3rem ; */
+    position: relative;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    opacity: 0.66;
+    margin-bottom: 28px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+}
+
+.cta {
+    display: inline-block;
+    padding: 14px 32px;
+    background: var(--bg);
+    color: var(--ecom-dark);
+    font-weight: 600;
+    font-size: 1rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    cursor: pointer;
+}
+
+.cta:hover {
+    box-shadow: var(--shadow);
+    background-color: var(--ecom-dark);
+    color: var(--bg);
+}
+
+.trust-strip {
+    display: flex;
+    justify-content: center;
+    gap: 56px;
+    padding: 28px 24px;
+    background-color: var(--bg);
+    border-bottom: 1px solid var(--border);
+    flex-wrap: wrap;
+}
+.trust-item{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--ecom-dark);
+}
+
+.trust-icon{
+    width: 44px;
+    height: 44px;
+    padding: 20px;
+    background-color: rgba(15, 118, 110, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center ;
+    font-size: 1.5rem;
+}
+
+.trust-item span{
+    font-size: 1.2rem;
+    /* font-weight: 400; */
+    color: var(--ecom-dark);
+}
+
+.section-wrap{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+
+}
+
+.section-title{
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 28px;
+    color: var(--ecom-dark);
+    letter-spacing: -0.2rem;
+}
+.categories{
+    padding: 56px 0px;
+}
+.categories-grid{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+}
+.category-card{
+    flex: 1 1 160px;
+    max-width: 200px;
+    background: rgb(240, 248, 248);
+    text-align: center;
+    padding: 28px 20px;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+}
+
+.category-card .icon{
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 16px;
+    background: linear-gradient(135deg, #d4ebe9 0%,#f0f0f0 100%);
+    border-radius: 14px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    font-size: 1.75rem;
+}
+
+.category-card h3{
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--ecom-dark);
+}
